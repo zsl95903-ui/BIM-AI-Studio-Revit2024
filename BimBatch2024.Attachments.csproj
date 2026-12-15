@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>BimBatch2024.Attachments</AssemblyName>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AttachmentWorker.cs;VectorDrawing.cs" />
+    <Reference Include="System.Web.Extensions" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+    <PackageReference Include="ACadSharp" Version="3.4.9" />
+  </ItemGroup>
+</Project>
